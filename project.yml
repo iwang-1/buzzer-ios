@@ -1,0 +1,29 @@
+name: Buzzer
+options:
+  bundleIdPrefix: dev.iwang
+  deploymentTarget:
+    iOS: "17.0"
+packages:
+  BuzzerKit:
+    path: .
+targets:
+  Buzzer:
+    type: application
+    platform: iOS
+    sources: [App]
+    dependencies:
+      - package: BuzzerKit
+        product: BuzzerKit
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Buzzer
+        UILaunchScreen: {}
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        NSLocalNetworkUsageDescription: Connects to a Jeopardy game running on your Wi-Fi.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.iwang.buzzer
+        SWIFT_VERSION: "5.9"
+        GENERATE_INFOPLIST_FILE: NO
