@@ -43,7 +43,6 @@ Create a room from the local-jeopardy host page, then enter its server address, 
 - Depends on the local-jeopardy server; it is not a standalone game.
 - No authentication beyond the per-room token the server issues on join.
 - The simulator flows were checked manually with screenshots; there is no automated UI test.
-- AI-assisted development.
 
 ## License
 
