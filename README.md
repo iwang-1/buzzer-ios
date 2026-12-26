@@ -1,6 +1,6 @@
 # buzzer-ios
 
-Native SwiftUI buzzer client for [local-jeopardy](https://github.com/iwang-1/local-jeopardy): join a room by code from an iPhone, see the clue, and buzz in against other players.
+Native SwiftUI buzzer client for local-jeopardy (a private repository): join a room by code from an iPhone, see the clue, and buzz in against other players. The phone also shows your score, the current game phase and the revealed answer, and has a Leave button. The server address defaults to `http://localhost:4173`.
 
 ## Results at a glance
 
@@ -13,7 +13,7 @@ Native SwiftUI buzzer client for [local-jeopardy](https://github.com/iwang-1/loc
 Needs Xcode 17+ and [xcodegen](https://github.com/yonaskolb/XcodeGen) (`brew install xcodegen`).
 
 ```bash
-# 1. start the game server (https://github.com/iwang-1/local-jeopardy)
+# 1. start the game server (the local-jeopardy repository is private, so this needs access)
 git clone https://github.com/iwang-1/local-jeopardy && cd local-jeopardy && npm ci && npm run lan
 
 # 2. generate the Xcode project, build, and run in a simulator
